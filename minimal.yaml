@@ -1,0 +1,29 @@
+allow-lan: false
+mode: rule
+log-level: info
+ipv6: false
+proxies:
+- name: 香港01-IPLC1-EIP
+  type: vmess
+  server: qkkbie.bp3.asdfgh123.net
+  port: 53011
+  uuid: a9837990-20db-430b-906a-206758f52bb8
+  alterId: 0
+  cipher: auto
+  udp: true
+- name: 香港01-IPLC2-EIP
+  type: vmess
+  server: c903x3n2.j0d.qwer123.net
+  port: 53011
+  uuid: a9837990-20db-430b-906a-206758f52bb8
+  alterId: 0
+  cipher: auto
+  udp: true
+proxy-groups:
+- name: PROXY
+  type: select
+  proxies:
+  - 香港01-IPLC1-EIP
+  - 香港01-IPLC2-EIP
+rules:
+- MATCH,PROXY
