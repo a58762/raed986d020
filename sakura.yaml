@@ -1,0 +1,1077 @@
+mode: rule
+log-level: info
+rules:
+- DOMAIN,doh.pub,DIRECT
+- DOMAIN,dns.alidns.com,DIRECT
+- IP-CIDR,223.5.5.5/32,DIRECT,no-resolve
+- IP-CIDR,119.29.29.29/32,DIRECT,no-resolve
+- IP-CIDR,114.114.114.114/32,DIRECT,no-resolve
+- DOMAIN,cloudflare-dns.com,宝可梦
+- DOMAIN,dns.google,宝可梦
+- IP-CIDR,1.1.1.1/32,宝可梦,no-resolve
+- IP-CIDR,8.8.8.8/32,宝可梦,no-resolve
+- DOMAIN-SUFFIX,services.googleapis.cn,🌐 Google 服务
+- DOMAIN-SUFFIX,xn--ngstr-lra8j.com,🌐 Google 服务
+- DOMAIN,safebrowsing.urlsec.qq.com,DIRECT
+- DOMAIN,safebrowsing.googleapis.com,DIRECT
+- DOMAIN,developer.apple.com,🍎 Apple 服务
+- DOMAIN-SUFFIX,digicert.com,🍎 Apple 服务
+- DOMAIN,ocsp.apple.com,🍎 Apple 服务
+- DOMAIN,ocsp.comodoca.com,🍎 Apple 服务
+- DOMAIN,ocsp.usertrust.com,🍎 Apple 服务
+- DOMAIN,ocsp.sectigo.com,🍎 Apple 服务
+- DOMAIN,ocsp.verisign.net,🍎 Apple 服务
+- DOMAIN-SUFFIX,apple-dns.net,🍎 Apple 服务
+- DOMAIN,testflight.apple.com,🍎 Apple 服务
+- DOMAIN,sandbox.itunes.apple.com,🍎 Apple 服务
+- DOMAIN,itunes.apple.com,🍎 Apple 服务
+- DOMAIN-SUFFIX,apps.apple.com,🍎 Apple 服务
+- DOMAIN-SUFFIX,blobstore.apple.com,🍎 Apple 服务
+- DOMAIN,cvws.icloud-content.com,🍎 Apple 服务
+- DOMAIN-SUFFIX,mzstatic.com,DIRECT
+- DOMAIN-SUFFIX,itunes.apple.com,DIRECT
+- DOMAIN-SUFFIX,icloud.com,DIRECT
+- DOMAIN-SUFFIX,icloud-content.com,DIRECT
+- DOMAIN-SUFFIX,me.com,DIRECT
+- DOMAIN-SUFFIX,aaplimg.com,DIRECT
+- DOMAIN-SUFFIX,cdn20.com,DIRECT
+- DOMAIN-SUFFIX,cdn-apple.com,DIRECT
+- DOMAIN-SUFFIX,akadns.net,DIRECT
+- DOMAIN-SUFFIX,akamaiedge.net,DIRECT
+- DOMAIN-SUFFIX,edgekey.net,DIRECT
+- DOMAIN-SUFFIX,mwcloudcdn.com,DIRECT
+- DOMAIN-SUFFIX,mwcname.com,DIRECT
+- DOMAIN-SUFFIX,apple.com,DIRECT
+- DOMAIN-SUFFIX,apple-cloudkit.com,DIRECT
+- DOMAIN-SUFFIX,apple-mapkit.com,DIRECT
+- DOMAIN,cn.bing.com,DIRECT
+- DOMAIN-SUFFIX,126.com,DIRECT
+- DOMAIN-SUFFIX,126.net,DIRECT
+- DOMAIN-SUFFIX,127.net,DIRECT
+- DOMAIN-SUFFIX,163.com,DIRECT
+- DOMAIN-SUFFIX,360buyimg.com,DIRECT
+- DOMAIN-SUFFIX,36kr.com,DIRECT
+- DOMAIN-SUFFIX,acfun.tv,DIRECT
+- DOMAIN-SUFFIX,air-matters.com,DIRECT
+- DOMAIN-SUFFIX,aixifan.com,DIRECT
+- DOMAIN-KEYWORD,alicdn,DIRECT
+- DOMAIN-KEYWORD,alipay,DIRECT
+- DOMAIN-KEYWORD,taobao,DIRECT
+- DOMAIN-SUFFIX,amap.com,DIRECT
+- DOMAIN-SUFFIX,autonavi.com,DIRECT
+- DOMAIN-SUFFIX,douyin.com,DIRECT
+- DOMAIN-SUFFIX,bytedance.com,DIRECT
+- DOMAIN-SUFFIX,toutiao.com,DIRECT
+- DOMAIN-SUFFIX,snssdk.com,DIRECT
+- DOMAIN-SUFFIX,amemv.com,DIRECT
+- DOMAIN-SUFFIX,ixigua.com,DIRECT
+- DOMAIN-KEYWORD,baidu,DIRECT
+- DOMAIN-SUFFIX,bdimg.com,DIRECT
+- DOMAIN-SUFFIX,bdstatic.com,DIRECT
+- DOMAIN-SUFFIX,bilibili.com,DIRECT
+- DOMAIN-SUFFIX,bilivideo.com,DIRECT
+- DOMAIN-SUFFIX,hdslb.com,DIRECT
+- DOMAIN-SUFFIX,biliapi.com,DIRECT
+- DOMAIN-SUFFIX,biliapi.net,DIRECT
+- DOMAIN-SUFFIX,caiyunapp.com,DIRECT
+- DOMAIN-SUFFIX,clouddn.com,DIRECT
+- DOMAIN-SUFFIX,cnbeta.com,DIRECT
+- DOMAIN-SUFFIX,cnbetacdn.com,DIRECT
+- DOMAIN-SUFFIX,cootekservice.com,DIRECT
+- DOMAIN-SUFFIX,csdn.net,DIRECT
+- DOMAIN-SUFFIX,ctrip.com,DIRECT
+- DOMAIN-SUFFIX,dgtle.com,DIRECT
+- DOMAIN-SUFFIX,dianping.com,DIRECT
+- DOMAIN-SUFFIX,douban.com,DIRECT
+- DOMAIN-SUFFIX,doubanio.com,DIRECT
+- DOMAIN-SUFFIX,duokan.com,DIRECT
+- DOMAIN-SUFFIX,easou.com,DIRECT
+- DOMAIN-SUFFIX,ele.me,DIRECT
+- DOMAIN-SUFFIX,feng.com,DIRECT
+- DOMAIN-SUFFIX,fir.im,DIRECT
+- DOMAIN-SUFFIX,frdic.com,DIRECT
+- DOMAIN-SUFFIX,g-cores.com,DIRECT
+- DOMAIN-SUFFIX,godic.net,DIRECT
+- DOMAIN-SUFFIX,gtimg.com,DIRECT
+- DOMAIN,cdn.hockeyapp.net,DIRECT
+- DOMAIN-SUFFIX,hongxiu.com,DIRECT
+- DOMAIN-SUFFIX,hxcdn.net,DIRECT
+- DOMAIN-SUFFIX,iciba.com,DIRECT
+- DOMAIN-SUFFIX,ifeng.com,DIRECT
+- DOMAIN-SUFFIX,ifengimg.com,DIRECT
+- DOMAIN-SUFFIX,ipip.net,DIRECT
+- DOMAIN-SUFFIX,iqiyi.com,DIRECT
+- DOMAIN-SUFFIX,jd.com,DIRECT
+- DOMAIN-SUFFIX,jianshu.com,DIRECT
+- DOMAIN-SUFFIX,knewone.com,DIRECT
+- DOMAIN-SUFFIX,le.com,DIRECT
+- DOMAIN-SUFFIX,lecloud.com,DIRECT
+- DOMAIN-SUFFIX,lemicp.com,DIRECT
+- DOMAIN-SUFFIX,licdn.com,DIRECT
+- DOMAIN-SUFFIX,luoo.net,DIRECT
+- DOMAIN-SUFFIX,meituan.com,DIRECT
+- DOMAIN-SUFFIX,meituan.net,DIRECT
+- DOMAIN-SUFFIX,mi.com,DIRECT
+- DOMAIN-SUFFIX,miaopai.com,DIRECT
+- DOMAIN-SUFFIX,microsoft.com,DIRECT
+- DOMAIN-SUFFIX,microsoftonline.com,DIRECT
+- DOMAIN-SUFFIX,miui.com,DIRECT
+- DOMAIN-SUFFIX,miwifi.com,DIRECT
+- DOMAIN-SUFFIX,mob.com,DIRECT
+- DOMAIN-SUFFIX,netease.com,DIRECT
+- DOMAIN-SUFFIX,office.com,DIRECT
+- DOMAIN-SUFFIX,office365.com,DIRECT
+- DOMAIN-KEYWORD,officecdn,DIRECT
+- DOMAIN-SUFFIX,oschina.net,DIRECT
+- DOMAIN-SUFFIX,ppsimg.com,DIRECT
+- DOMAIN-SUFFIX,pstatp.com,DIRECT
+- DOMAIN-SUFFIX,qcloud.com,DIRECT
+- DOMAIN-SUFFIX,qdaily.com,DIRECT
+- DOMAIN-SUFFIX,qdmm.com,DIRECT
+- DOMAIN-SUFFIX,qhimg.com,DIRECT
+- DOMAIN-SUFFIX,qhres.com,DIRECT
+- DOMAIN-SUFFIX,qidian.com,DIRECT
+- DOMAIN-SUFFIX,qihucdn.com,DIRECT
+- DOMAIN-SUFFIX,qiniu.com,DIRECT
+- DOMAIN-SUFFIX,qiniucdn.com,DIRECT
+- DOMAIN-SUFFIX,qiyipic.com,DIRECT
+- DOMAIN-SUFFIX,qq.com,DIRECT
+- DOMAIN-SUFFIX,qqurl.com,DIRECT
+- DOMAIN-SUFFIX,rarbg.to,DIRECT
+- DOMAIN-SUFFIX,ruguoapp.com,DIRECT
+- DOMAIN-SUFFIX,segmentfault.com,DIRECT
+- DOMAIN-SUFFIX,sinaapp.com,DIRECT
+- DOMAIN-SUFFIX,sinaimg.cn,DIRECT
+- DOMAIN-SUFFIX,smzdm.com,DIRECT
+- DOMAIN-SUFFIX,snapdrop.net,DIRECT
+- DOMAIN-SUFFIX,sogou.com,DIRECT
+- DOMAIN-SUFFIX,sogoucdn.com,DIRECT
+- DOMAIN-SUFFIX,sohu.com,DIRECT
+- DOMAIN-SUFFIX,soku.com,DIRECT
+- DOMAIN-SUFFIX,speedtest.net,DIRECT
+- DOMAIN-SUFFIX,sspai.com,DIRECT
+- DOMAIN-SUFFIX,suning.com,DIRECT
+- DOMAIN-SUFFIX,taobao.com,DIRECT
+- DOMAIN-SUFFIX,tencent.com,DIRECT
+- DOMAIN-SUFFIX,tenpay.com,DIRECT
+- DOMAIN-SUFFIX,tianyancha.com,DIRECT
+- DOMAIN-SUFFIX,tmall.com,DIRECT
+- DOMAIN-SUFFIX,tudou.com,DIRECT
+- DOMAIN-SUFFIX,umetrip.com,DIRECT
+- DOMAIN-SUFFIX,upaiyun.com,DIRECT
+- DOMAIN-SUFFIX,upyun.com,DIRECT
+- DOMAIN-SUFFIX,veryzhun.com,DIRECT
+- DOMAIN-SUFFIX,weather.com,DIRECT
+- DOMAIN-SUFFIX,weibo.com,DIRECT
+- DOMAIN-SUFFIX,xiami.com,DIRECT
+- DOMAIN-SUFFIX,xiami.net,DIRECT
+- DOMAIN-SUFFIX,xiaomicp.com,DIRECT
+- DOMAIN-SUFFIX,ximalaya.com,DIRECT
+- DOMAIN-SUFFIX,xmcdn.com,DIRECT
+- DOMAIN-SUFFIX,xunlei.com,DIRECT
+- DOMAIN-SUFFIX,yhd.com,DIRECT
+- DOMAIN-SUFFIX,yihaodianimg.com,DIRECT
+- DOMAIN-SUFFIX,yinxiang.com,DIRECT
+- DOMAIN-SUFFIX,ykimg.com,DIRECT
+- DOMAIN-SUFFIX,youdao.com,DIRECT
+- DOMAIN-SUFFIX,youku.com,DIRECT
+- DOMAIN-SUFFIX,zealer.com,DIRECT
+- DOMAIN-SUFFIX,zhihu.com,DIRECT
+- DOMAIN-SUFFIX,zhimg.com,DIRECT
+- DOMAIN-SUFFIX,zimuzu.tv,DIRECT
+- DOMAIN-SUFFIX,zoho.com,DIRECT
+- DOMAIN-SUFFIX,openai.com,🤖 AI 服务
+- DOMAIN-SUFFIX,ai.com,🤖 AI 服务
+- DOMAIN-SUFFIX,chatgpt.com,🤖 AI 服务
+- DOMAIN-SUFFIX,oaistatic.com,🤖 AI 服务
+- DOMAIN-SUFFIX,oaiusercontent.com,🤖 AI 服务
+- DOMAIN-SUFFIX,claude.ai,🤖 AI 服务
+- DOMAIN-SUFFIX,anthropic.com,🤖 AI 服务
+- DOMAIN-SUFFIX,bard.google.com,🤖 AI 服务
+- DOMAIN-SUFFIX,gemini.google.com,🤖 AI 服务
+- DOMAIN-SUFFIX,perplexity.ai,🤖 AI 服务
+- DOMAIN-SUFFIX,poe.com,🤖 AI 服务
+- DOMAIN-SUFFIX,you.com,🤖 AI 服务
+- DOMAIN-SUFFIX,character.ai,🤖 AI 服务
+- DOMAIN-SUFFIX,midjourney.com,🤖 AI 服务
+- DOMAIN-SUFFIX,suno.ai,🤖 AI 服务
+- DOMAIN-SUFFIX,udio.com,🤖 AI 服务
+- DOMAIN-SUFFIX,netflix.com,📺 流媒体
+- DOMAIN-SUFFIX,netflix.net,📺 流媒体
+- DOMAIN-SUFFIX,nflximg.com,📺 流媒体
+- DOMAIN-SUFFIX,nflximg.net,📺 流媒体
+- DOMAIN-SUFFIX,nflxvideo.net,📺 流媒体
+- DOMAIN-SUFFIX,nflxso.net,📺 流媒体
+- DOMAIN-SUFFIX,nflxext.com,📺 流媒体
+- DOMAIN-SUFFIX,disney.com,📺 流媒体
+- DOMAIN-SUFFIX,disneyplus.com,📺 流媒体
+- DOMAIN-SUFFIX,disney-plus.net,📺 流媒体
+- DOMAIN-SUFFIX,disneystreaming.com,📺 流媒体
+- DOMAIN-SUFFIX,dssott.com,📺 流媒体
+- DOMAIN-SUFFIX,youtube.com,📺 流媒体
+- DOMAIN-SUFFIX,youtubei.googleapis.com,📺 流媒体
+- DOMAIN-SUFFIX,yt.be,📺 流媒体
+- DOMAIN-SUFFIX,googlevideo.com,📺 流媒体
+- DOMAIN-SUFFIX,spotifycdn.com,📺 流媒体
+- DOMAIN-SUFFIX,scdn.co,📺 流媒体
+- DOMAIN-SUFFIX,tiktok.com,📺 流媒体
+- DOMAIN-SUFFIX,tiktokcdn.com,📺 流媒体
+- DOMAIN-SUFFIX,tiktokv.com,📺 流媒体
+- DOMAIN-SUFFIX,musical.ly,📺 流媒体
+- DOMAIN-SUFFIX,ttvnw.net,📺 流媒体
+- DOMAIN-SUFFIX,hbo.com,📺 流媒体
+- DOMAIN-SUFFIX,hbomax.com,📺 流媒体
+- DOMAIN-SUFFIX,primevideo.com,📺 流媒体
+- DOMAIN-SUFFIX,aiv-cdn.net,📺 流媒体
+- DOMAIN-SUFFIX,telegram.me,📲 Telegram
+- DOMAIN-SUFFIX,telegram.dog,📲 Telegram
+- DOMAIN-SUFFIX,t.me,📲 Telegram
+- DOMAIN-SUFFIX,telesco.pe,📲 Telegram
+- DOMAIN-SUFFIX,twitter.com,📱 社交媒体
+- DOMAIN-SUFFIX,x.com,📱 社交媒体
+- DOMAIN-SUFFIX,t.co,📱 社交媒体
+- DOMAIN-SUFFIX,instagram.com,📱 社交媒体
+- DOMAIN-SUFFIX,cdninstagram.com,📱 社交媒体
+- DOMAIN-SUFFIX,facebook.com,📱 社交媒体
+- DOMAIN-SUFFIX,fb.com,📱 社交媒体
+- DOMAIN-SUFFIX,facebook.net,📱 社交媒体
+- DOMAIN-SUFFIX,whatsapp.com,📱 社交媒体
+- DOMAIN-SUFFIX,whatsapp.net,📱 社交媒体
+- DOMAIN-SUFFIX,discord.com,📱 社交媒体
+- DOMAIN-SUFFIX,discord.gg,📱 社交媒体
+- DOMAIN-SUFFIX,discordapp.com,📱 社交媒体
+- DOMAIN-SUFFIX,discordapp.net,📱 社交媒体
+- DOMAIN-SUFFIX,reddit.com,📱 社交媒体
+- DOMAIN-SUFFIX,redd.it,📱 社交媒体
+- DOMAIN-SUFFIX,redditmedia.com,📱 社交媒体
+- DOMAIN-SUFFIX,steampowered.com,🎮 游戏平台
+- DOMAIN-SUFFIX,steamcontent.com,🎮 游戏平台
+- DOMAIN-SUFFIX,steamstatic.com,🎮 游戏平台
+- DOMAIN-SUFFIX,epicgames.com,🎮 游戏平台
+- DOMAIN-SUFFIX,unrealengine.com,🎮 游戏平台
+- DOMAIN-SUFFIX,nintendo.com,🎮 游戏平台
+- DOMAIN-SUFFIX,nintendo.net,🎮 游戏平台
+- DOMAIN-SUFFIX,battle.net,🎮 游戏平台
+- DOMAIN-SUFFIX,blizzard.com,🎮 游戏平台
+- DOMAIN-SUFFIX,riotgames.com,🎮 游戏平台
+- DOMAIN-SUFFIX,leagueoflegends.com,🎮 游戏平台
+- DOMAIN-KEYWORD,amazon,宝可梦
+- DOMAIN-KEYWORD,google,🌐 Google 服务
+- DOMAIN-KEYWORD,gmail,🌐 Google 服务
+- DOMAIN-KEYWORD,youtube,📺 流媒体
+- DOMAIN-KEYWORD,facebook,📱 社交媒体
+- DOMAIN-SUFFIX,fb.me,📱 社交媒体
+- DOMAIN-SUFFIX,fbcdn.net,📱 社交媒体
+- DOMAIN-KEYWORD,twitter,📱 社交媒体
+- DOMAIN-KEYWORD,instagram,📱 社交媒体
+- DOMAIN-KEYWORD,dropbox,宝可梦
+- DOMAIN-SUFFIX,twimg.com,📱 社交媒体
+- DOMAIN-KEYWORD,blogspot,宝可梦
+- DOMAIN-SUFFIX,youtu.be,📺 流媒体
+- DOMAIN-KEYWORD,whatsapp,📱 社交媒体
+- DOMAIN-KEYWORD,admarvel,🛑 广告拦截
+- DOMAIN-KEYWORD,admaster,🛑 广告拦截
+- DOMAIN-KEYWORD,adsage,🛑 广告拦截
+- DOMAIN-KEYWORD,adsmogo,🛑 广告拦截
+- DOMAIN-KEYWORD,adsrvmedia,🛑 广告拦截
+- DOMAIN-KEYWORD,adwords,🛑 广告拦截
+- DOMAIN-KEYWORD,adservice,🛑 广告拦截
+- DOMAIN-SUFFIX,appsflyer.com,🛑 广告拦截
+- DOMAIN-KEYWORD,domob,🛑 广告拦截
+- DOMAIN-SUFFIX,doubleclick.net,🛑 广告拦截
+- DOMAIN-KEYWORD,duomeng,🛑 广告拦截
+- DOMAIN-KEYWORD,dwtrack,🛑 广告拦截
+- DOMAIN-KEYWORD,guanggao,🛑 广告拦截
+- DOMAIN-KEYWORD,lianmeng,🛑 广告拦截
+- DOMAIN-SUFFIX,mmstat.com,🛑 广告拦截
+- DOMAIN-KEYWORD,mopub,🛑 广告拦截
+- DOMAIN-KEYWORD,omgmta,🛑 广告拦截
+- DOMAIN-KEYWORD,openx,🛑 广告拦截
+- DOMAIN-KEYWORD,partnerad,🛑 广告拦截
+- DOMAIN-KEYWORD,pingfore,🛑 广告拦截
+- DOMAIN-KEYWORD,supersonicads,🛑 广告拦截
+- DOMAIN-KEYWORD,uedas,🛑 广告拦截
+- DOMAIN-KEYWORD,umeng,🛑 广告拦截
+- DOMAIN-KEYWORD,usage,🛑 广告拦截
+- DOMAIN-SUFFIX,vungle.com,🛑 广告拦截
+- DOMAIN-KEYWORD,wlmonitor,🛑 广告拦截
+- DOMAIN-KEYWORD,zjtoolbar,🛑 广告拦截
+- DOMAIN-SUFFIX,9to5mac.com,宝可梦
+- DOMAIN-SUFFIX,abpchina.org,宝可梦
+- DOMAIN-SUFFIX,adblockplus.org,宝可梦
+- DOMAIN-SUFFIX,adobe.com,宝可梦
+- DOMAIN-SUFFIX,akamaized.net,宝可梦
+- DOMAIN-SUFFIX,alfredapp.com,宝可梦
+- DOMAIN-SUFFIX,amplitude.com,宝可梦
+- DOMAIN-SUFFIX,ampproject.org,宝可梦
+- DOMAIN-SUFFIX,android.com,🌐 Google 服务
+- DOMAIN-SUFFIX,angularjs.org,宝可梦
+- DOMAIN-SUFFIX,aolcdn.com,宝可梦
+- DOMAIN-SUFFIX,apkpure.com,宝可梦
+- DOMAIN-SUFFIX,appledaily.com,宝可梦
+- DOMAIN-SUFFIX,appshopper.com,宝可梦
+- DOMAIN-SUFFIX,appspot.com,🌐 Google 服务
+- DOMAIN-SUFFIX,arcgis.com,宝可梦
+- DOMAIN-SUFFIX,archive.org,宝可梦
+- DOMAIN-SUFFIX,armorgames.com,宝可梦
+- DOMAIN-SUFFIX,aspnetcdn.com,宝可梦
+- DOMAIN-SUFFIX,att.com,宝可梦
+- DOMAIN-SUFFIX,awsstatic.com,宝可梦
+- DOMAIN-SUFFIX,azureedge.net,宝可梦
+- DOMAIN-SUFFIX,azurewebsites.net,宝可梦
+- DOMAIN-SUFFIX,bing.com,🪟 Microsoft 服务
+- DOMAIN-SUFFIX,bintray.com,宝可梦
+- DOMAIN-SUFFIX,bit.com,宝可梦
+- DOMAIN-SUFFIX,bit.ly,宝可梦
+- DOMAIN-SUFFIX,bitbucket.org,宝可梦
+- DOMAIN-SUFFIX,bjango.com,宝可梦
+- DOMAIN-SUFFIX,bkrtx.com,宝可梦
+- DOMAIN-SUFFIX,blog.com,宝可梦
+- DOMAIN-SUFFIX,blogcdn.com,宝可梦
+- DOMAIN-SUFFIX,blogger.com,宝可梦
+- DOMAIN-SUFFIX,blogsmithmedia.com,宝可梦
+- DOMAIN-SUFFIX,blogspot.com,宝可梦
+- DOMAIN-SUFFIX,blogspot.hk,宝可梦
+- DOMAIN-SUFFIX,bloomberg.com,宝可梦
+- DOMAIN-SUFFIX,box.com,宝可梦
+- DOMAIN-SUFFIX,box.net,宝可梦
+- DOMAIN-SUFFIX,cachefly.net,宝可梦
+- DOMAIN-SUFFIX,chromium.org,宝可梦
+- DOMAIN-SUFFIX,cl.ly,宝可梦
+- DOMAIN-SUFFIX,cloudflare.com,宝可梦
+- DOMAIN-SUFFIX,cloudfront.net,宝可梦
+- DOMAIN-SUFFIX,cloudmagic.com,宝可梦
+- DOMAIN-SUFFIX,cmail19.com,宝可梦
+- DOMAIN-SUFFIX,cnet.com,宝可梦
+- DOMAIN-SUFFIX,cocoapods.org,宝可梦
+- DOMAIN-SUFFIX,comodoca.com,宝可梦
+- DOMAIN-SUFFIX,crashlytics.com,宝可梦
+- DOMAIN-SUFFIX,culturedcode.com,宝可梦
+- DOMAIN-SUFFIX,d.pr,宝可梦
+- DOMAIN-SUFFIX,danilo.to,宝可梦
+- DOMAIN-SUFFIX,dayone.me,宝可梦
+- DOMAIN-SUFFIX,db.tt,宝可梦
+- DOMAIN-SUFFIX,deskconnect.com,宝可梦
+- DOMAIN-SUFFIX,disq.us,宝可梦
+- DOMAIN-SUFFIX,disqus.com,宝可梦
+- DOMAIN-SUFFIX,disquscdn.com,宝可梦
+- DOMAIN-SUFFIX,dnsimple.com,宝可梦
+- DOMAIN-SUFFIX,docker.com,宝可梦
+- DOMAIN-SUFFIX,dribbble.com,宝可梦
+- DOMAIN-SUFFIX,droplr.com,宝可梦
+- DOMAIN-SUFFIX,duckduckgo.com,宝可梦
+- DOMAIN-SUFFIX,dueapp.com,宝可梦
+- DOMAIN-SUFFIX,dytt8.net,宝可梦
+- DOMAIN-SUFFIX,edgecastcdn.net,宝可梦
+- DOMAIN-SUFFIX,edgesuite.net,宝可梦
+- DOMAIN-SUFFIX,engadget.com,宝可梦
+- DOMAIN-SUFFIX,entrust.net,宝可梦
+- DOMAIN-SUFFIX,eurekavpt.com,宝可梦
+- DOMAIN-SUFFIX,evernote.com,宝可梦
+- DOMAIN-SUFFIX,fabric.io,宝可梦
+- DOMAIN-SUFFIX,fast.com,宝可梦
+- DOMAIN-SUFFIX,fastly.net,宝可梦
+- DOMAIN-SUFFIX,fc2.com,宝可梦
+- DOMAIN-SUFFIX,feedburner.com,宝可梦
+- DOMAIN-SUFFIX,feedly.com,宝可梦
+- DOMAIN-SUFFIX,feedsportal.com,宝可梦
+- DOMAIN-SUFFIX,fiftythree.com,宝可梦
+- DOMAIN-SUFFIX,firebaseio.com,🌐 Google 服务
+- DOMAIN-SUFFIX,flexibits.com,宝可梦
+- DOMAIN-SUFFIX,flickr.com,宝可梦
+- DOMAIN-SUFFIX,flipboard.com,宝可梦
+- DOMAIN-SUFFIX,g.co,🌐 Google 服务
+- DOMAIN-SUFFIX,gabia.net,宝可梦
+- DOMAIN-SUFFIX,geni.us,宝可梦
+- DOMAIN-SUFFIX,gfx.ms,宝可梦
+- DOMAIN-SUFFIX,ggpht.com,🌐 Google 服务
+- DOMAIN-SUFFIX,ghostnoteapp.com,宝可梦
+- DOMAIN-SUFFIX,git.io,宝可梦
+- DOMAIN-KEYWORD,github,宝可梦
+- DOMAIN-SUFFIX,globalsign.com,宝可梦
+- DOMAIN-SUFFIX,gmodules.com,🌐 Google 服务
+- DOMAIN-SUFFIX,godaddy.com,宝可梦
+- DOMAIN-SUFFIX,golang.org,🌐 Google 服务
+- DOMAIN-SUFFIX,gongm.in,宝可梦
+- DOMAIN-SUFFIX,goo.gl,🌐 Google 服务
+- DOMAIN-SUFFIX,goodreaders.com,宝可梦
+- DOMAIN-SUFFIX,goodreads.com,宝可梦
+- DOMAIN-SUFFIX,gravatar.com,🌐 Google 服务
+- DOMAIN-SUFFIX,gstatic.com,🌐 Google 服务
+- DOMAIN-SUFFIX,gvt0.com,🌐 Google 服务
+- DOMAIN-SUFFIX,hockeyapp.net,宝可梦
+- DOMAIN-SUFFIX,hotmail.com,🪟 Microsoft 服务
+- DOMAIN-SUFFIX,icons8.com,宝可梦
+- DOMAIN-SUFFIX,ifixit.com,宝可梦
+- DOMAIN-SUFFIX,ift.tt,宝可梦
+- DOMAIN-SUFFIX,ifttt.com,宝可梦
+- DOMAIN-SUFFIX,iherb.com,宝可梦
+- DOMAIN-SUFFIX,imageshack.us,宝可梦
+- DOMAIN-SUFFIX,img.ly,宝可梦
+- DOMAIN-SUFFIX,imgur.com,宝可梦
+- DOMAIN-SUFFIX,imore.com,宝可梦
+- DOMAIN-SUFFIX,instapaper.com,宝可梦
+- DOMAIN-SUFFIX,ipn.li,宝可梦
+- DOMAIN-SUFFIX,is.gd,宝可梦
+- DOMAIN-SUFFIX,issuu.com,宝可梦
+- DOMAIN-SUFFIX,itgonglun.com,宝可梦
+- DOMAIN-SUFFIX,itun.es,宝可梦
+- DOMAIN-SUFFIX,ixquick.com,宝可梦
+- DOMAIN-SUFFIX,j.mp,宝可梦
+- DOMAIN-SUFFIX,js.revsci.net,宝可梦
+- DOMAIN-SUFFIX,jshint.com,宝可梦
+- DOMAIN-SUFFIX,jtvnw.net,📺 流媒体
+- DOMAIN-SUFFIX,justgetflux.com,宝可梦
+- DOMAIN-SUFFIX,kat.cr,宝可梦
+- DOMAIN-SUFFIX,klip.me,宝可梦
+- DOMAIN-SUFFIX,libsyn.com,宝可梦
+- DOMAIN-SUFFIX,linkedin.com,宝可梦
+- DOMAIN-SUFFIX,line-apps.com,宝可梦
+- DOMAIN-SUFFIX,linode.com,宝可梦
+- DOMAIN-SUFFIX,lithium.com,宝可梦
+- DOMAIN-SUFFIX,littlehj.com,宝可梦
+- DOMAIN-SUFFIX,live.com,🪟 Microsoft 服务
+- DOMAIN-SUFFIX,live.net,🪟 Microsoft 服务
+- DOMAIN-SUFFIX,livefilestore.com,宝可梦
+- DOMAIN-SUFFIX,llnwd.net,宝可梦
+- DOMAIN-SUFFIX,macid.co,宝可梦
+- DOMAIN-SUFFIX,macromedia.com,宝可梦
+- DOMAIN-SUFFIX,macrumors.com,宝可梦
+- DOMAIN-SUFFIX,mashable.com,宝可梦
+- DOMAIN-SUFFIX,mathjax.org,宝可梦
+- DOMAIN-SUFFIX,medium.com,宝可梦
+- DOMAIN-SUFFIX,mega.co.nz,宝可梦
+- DOMAIN-SUFFIX,mega.nz,宝可梦
+- DOMAIN-SUFFIX,megaupload.com,宝可梦
+- DOMAIN-SUFFIX,microsofttranslator.com,🪟 Microsoft 服务
+- DOMAIN-SUFFIX,mindnode.com,宝可梦
+- DOMAIN-SUFFIX,mobile01.com,宝可梦
+- DOMAIN-SUFFIX,modmyi.com,宝可梦
+- DOMAIN-SUFFIX,msedge.net,宝可梦
+- DOMAIN-SUFFIX,myfontastic.com,宝可梦
+- DOMAIN-SUFFIX,name.com,宝可梦
+- DOMAIN-SUFFIX,nextmedia.com,宝可梦
+- DOMAIN-SUFFIX,nsstatic.net,宝可梦
+- DOMAIN-SUFFIX,nssurge.com,宝可梦
+- DOMAIN-SUFFIX,nyt.com,宝可梦
+- DOMAIN-SUFFIX,nytimes.com,宝可梦
+- DOMAIN-SUFFIX,omnigroup.com,宝可梦
+- DOMAIN-SUFFIX,onedrive.com,🪟 Microsoft 服务
+- DOMAIN-SUFFIX,onenote.com,🪟 Microsoft 服务
+- DOMAIN-SUFFIX,ooyala.com,宝可梦
+- DOMAIN-SUFFIX,openvpn.net,宝可梦
+- DOMAIN-SUFFIX,openwrt.org,宝可梦
+- DOMAIN-SUFFIX,orkut.com,宝可梦
+- DOMAIN-SUFFIX,osxdaily.com,宝可梦
+- DOMAIN-SUFFIX,outlook.com,🪟 Microsoft 服务
+- DOMAIN-SUFFIX,ow.ly,宝可梦
+- DOMAIN-SUFFIX,paddleapi.com,宝可梦
+- DOMAIN-SUFFIX,parallels.com,宝可梦
+- DOMAIN-SUFFIX,parse.com,宝可梦
+- DOMAIN-SUFFIX,pdfexpert.com,宝可梦
+- DOMAIN-SUFFIX,periscope.tv,宝可梦
+- DOMAIN-SUFFIX,pinboard.in,宝可梦
+- DOMAIN-SUFFIX,pinterest.com,宝可梦
+- DOMAIN-SUFFIX,pixelmator.com,宝可梦
+- DOMAIN-SUFFIX,pixiv.net,宝可梦
+- DOMAIN-SUFFIX,playpcesor.com,宝可梦
+- DOMAIN-SUFFIX,playstation.com,🎮 游戏平台
+- DOMAIN-SUFFIX,playstation.com.hk,🎮 游戏平台
+- DOMAIN-SUFFIX,playstation.net,🎮 游戏平台
+- DOMAIN-SUFFIX,playstationnetwork.com,🎮 游戏平台
+- DOMAIN-SUFFIX,pushwoosh.com,宝可梦
+- DOMAIN-SUFFIX,rime.im,宝可梦
+- DOMAIN-SUFFIX,servebom.com,宝可梦
+- DOMAIN-SUFFIX,sfx.ms,宝可梦
+- DOMAIN-SUFFIX,shadowsocks.org,宝可梦
+- DOMAIN-SUFFIX,sharethis.com,宝可梦
+- DOMAIN-SUFFIX,shazam.com,宝可梦
+- DOMAIN-SUFFIX,skype.com,宝可梦
+- DOMAIN-SUFFIX,smartdns.com,宝可梦
+- DOMAIN-SUFFIX,smartmailcloud.com,宝可梦
+- DOMAIN-SUFFIX,sndcdn.com,宝可梦
+- DOMAIN-SUFFIX,sony.com,宝可梦
+- DOMAIN-SUFFIX,soundcloud.com,宝可梦
+- DOMAIN-SUFFIX,sourceforge.net,宝可梦
+- DOMAIN-SUFFIX,spotify.com,📺 流媒体
+- DOMAIN-SUFFIX,squarespace.com,宝可梦
+- DOMAIN-SUFFIX,sstatic.net,宝可梦
+- DOMAIN-SUFFIX,st.luluku.pw,宝可梦
+- DOMAIN-SUFFIX,stackoverflow.com,宝可梦
+- DOMAIN-SUFFIX,startpage.com,宝可梦
+- DOMAIN-SUFFIX,staticflickr.com,宝可梦
+- DOMAIN-SUFFIX,steamcommunity.com,🎮 游戏平台
+- DOMAIN-SUFFIX,symauth.com,宝可梦
+- DOMAIN-SUFFIX,symcb.com,宝可梦
+- DOMAIN-SUFFIX,symcd.com,宝可梦
+- DOMAIN-SUFFIX,tapbots.com,宝可梦
+- DOMAIN-SUFFIX,tapbots.net,宝可梦
+- DOMAIN-SUFFIX,tdesktop.com,📲 Telegram
+- DOMAIN-SUFFIX,techcrunch.com,宝可梦
+- DOMAIN-SUFFIX,techsmith.com,宝可梦
+- DOMAIN-SUFFIX,thepiratebay.org,宝可梦
+- DOMAIN-SUFFIX,theverge.com,宝可梦
+- DOMAIN-SUFFIX,time.com,宝可梦
+- DOMAIN-SUFFIX,timeinc.net,宝可梦
+- DOMAIN-SUFFIX,tiny.cc,宝可梦
+- DOMAIN-SUFFIX,tinypic.com,宝可梦
+- DOMAIN-SUFFIX,tmblr.co,宝可梦
+- DOMAIN-SUFFIX,todoist.com,宝可梦
+- DOMAIN-SUFFIX,trello.com,宝可梦
+- DOMAIN-SUFFIX,trustasiassl.com,宝可梦
+- DOMAIN-SUFFIX,tumblr.co,宝可梦
+- DOMAIN-SUFFIX,tumblr.com,宝可梦
+- DOMAIN-SUFFIX,tweetdeck.com,宝可梦
+- DOMAIN-SUFFIX,tweetmarker.net,宝可梦
+- DOMAIN-SUFFIX,twitch.tv,📺 流媒体
+- DOMAIN-SUFFIX,txmblr.com,宝可梦
+- DOMAIN-SUFFIX,typekit.net,宝可梦
+- DOMAIN-SUFFIX,ubertags.com,宝可梦
+- DOMAIN-SUFFIX,ublock.org,宝可梦
+- DOMAIN-SUFFIX,ubnt.com,宝可梦
+- DOMAIN-SUFFIX,ulyssesapp.com,宝可梦
+- DOMAIN-SUFFIX,urchin.com,宝可梦
+- DOMAIN-SUFFIX,usertrust.com,宝可梦
+- DOMAIN-SUFFIX,v.gd,宝可梦
+- DOMAIN-SUFFIX,v2ex.com,宝可梦
+- DOMAIN-SUFFIX,vimeo.com,宝可梦
+- DOMAIN-SUFFIX,vimeocdn.com,宝可梦
+- DOMAIN-SUFFIX,vine.co,宝可梦
+- DOMAIN-SUFFIX,vivaldi.com,宝可梦
+- DOMAIN-SUFFIX,vox-cdn.com,宝可梦
+- DOMAIN-SUFFIX,vsco.co,宝可梦
+- DOMAIN-SUFFIX,vultr.com,宝可梦
+- DOMAIN-SUFFIX,w.org,宝可梦
+- DOMAIN-SUFFIX,w3schools.com,宝可梦
+- DOMAIN-SUFFIX,webtype.com,宝可梦
+- DOMAIN-SUFFIX,wikiwand.com,宝可梦
+- DOMAIN-SUFFIX,wikileaks.org,宝可梦
+- DOMAIN-SUFFIX,wikimedia.org,宝可梦
+- DOMAIN-SUFFIX,wikipedia.com,宝可梦
+- DOMAIN-SUFFIX,wikipedia.org,宝可梦
+- DOMAIN-SUFFIX,windows.com,🪟 Microsoft 服务
+- DOMAIN-SUFFIX,windows.net,🪟 Microsoft 服务
+- DOMAIN-SUFFIX,wire.com,宝可梦
+- DOMAIN-SUFFIX,wordpress.com,宝可梦
+- DOMAIN-SUFFIX,workflowy.com,宝可梦
+- DOMAIN-SUFFIX,wp.com,宝可梦
+- DOMAIN-SUFFIX,wsj.com,宝可梦
+- DOMAIN-SUFFIX,wsj.net,宝可梦
+- DOMAIN-SUFFIX,xda-developers.com,宝可梦
+- DOMAIN-SUFFIX,xeeno.com,宝可梦
+- DOMAIN-SUFFIX,xiti.com,宝可梦
+- DOMAIN-SUFFIX,yahoo.com,宝可梦
+- DOMAIN-SUFFIX,yimg.com,宝可梦
+- DOMAIN-SUFFIX,ying.com,宝可梦
+- DOMAIN-SUFFIX,yoyo.org,宝可梦
+- DOMAIN-SUFFIX,ytimg.com,📺 流媒体
+- DOMAIN-SUFFIX,telegra.ph,📲 Telegram
+- DOMAIN-SUFFIX,telegram.org,📲 Telegram
+- IP-CIDR,91.105.192.0/23,📲 Telegram,no-resolve
+- IP-CIDR,91.108.4.0/22,📲 Telegram,no-resolve
+- IP-CIDR,91.108.8.0/21,📲 Telegram,no-resolve
+- IP-CIDR,91.108.16.0/22,📲 Telegram,no-resolve
+- IP-CIDR,91.108.20.0/22,📲 Telegram,no-resolve
+- IP-CIDR,91.108.56.0/22,📲 Telegram,no-resolve
+- IP-CIDR,149.154.160.0/20,📲 Telegram,no-resolve
+- IP-CIDR,185.76.151.0/24,📲 Telegram,no-resolve
+- IP-CIDR6,2001:67c:4e8::/48,📲 Telegram,no-resolve
+- IP-CIDR6,2001:b28:f23c::/48,📲 Telegram,no-resolve
+- IP-CIDR6,2001:b28:f23d::/48,📲 Telegram,no-resolve
+- IP-CIDR6,2001:b28:f23f::/48,📲 Telegram,no-resolve
+- IP-CIDR6,2a0a:f280::/32,📲 Telegram,no-resolve
+- IP-CIDR,120.232.181.162/32,宝可梦,no-resolve
+- IP-CIDR,120.241.147.226/32,宝可梦,no-resolve
+- IP-CIDR,120.253.253.226/32,宝可梦,no-resolve
+- IP-CIDR,120.253.255.162/32,宝可梦,no-resolve
+- IP-CIDR,120.253.255.34/32,宝可梦,no-resolve
+- IP-CIDR,120.253.255.98/32,宝可梦,no-resolve
+- IP-CIDR,180.163.150.162/32,宝可梦,no-resolve
+- IP-CIDR,180.163.150.34/32,宝可梦,no-resolve
+- IP-CIDR,180.163.151.162/32,宝可梦,no-resolve
+- IP-CIDR,180.163.151.34/32,宝可梦,no-resolve
+- IP-CIDR,203.208.39.0/24,宝可梦,no-resolve
+- IP-CIDR,203.208.40.0/24,宝可梦,no-resolve
+- IP-CIDR,203.208.41.0/24,宝可梦,no-resolve
+- IP-CIDR,203.208.43.0/24,宝可梦,no-resolve
+- IP-CIDR,203.208.50.0/24,宝可梦,no-resolve
+- IP-CIDR,220.181.174.162/32,宝可梦,no-resolve
+- IP-CIDR,220.181.174.226/32,宝可梦,no-resolve
+- IP-CIDR,220.181.174.34/32,宝可梦,no-resolve
+- DOMAIN,injections.adguard.org,DIRECT
+- DOMAIN,local.adguard.org,DIRECT
+- DOMAIN-SUFFIX,lan,DIRECT
+- DOMAIN-SUFFIX,local,DIRECT
+- IP-CIDR,127.0.0.0/8,DIRECT
+- IP-CIDR,172.16.0.0/12,DIRECT
+- IP-CIDR,192.168.0.0/16,DIRECT
+- IP-CIDR,10.0.0.0/8,DIRECT
+- IP-CIDR,17.0.0.0/8,DIRECT
+- IP-CIDR,100.64.0.0/10,DIRECT
+- IP-CIDR,224.0.0.0/4,DIRECT
+- IP-CIDR6,fe80::/10,DIRECT
+- DOMAIN-SUFFIX,cn,DIRECT
+- DOMAIN-KEYWORD,-cn,DIRECT
+- GEOIP,CN,DIRECT
+- MATCH,宝可梦
+allow-lan: false
+ipv6: false
+unified-delay: true
+tcp-concurrent: true
+dns:
+  enable: true
+  ipv6: false
+  respect-rules: false
+  use-hosts: true
+  enhanced-mode: fake-ip
+  fake-ip-range: 198.18.0.1/16
+  fake-ip-filter-mode: blacklist
+  fake-ip-filter:
+  - '*.lan'
+  - '*.local'
+  - +.msftconnecttest.com
+  - +.msftncsi.com
+  - time.*.com
+  - ntp.*.com
+  - +.pool.ntp.org
+  - stun.*.*
+  - +.stun.*.*
+  - +.xboxlive.com
+  - lens.l.google.com
+  - doh.pub
+  - dns.alidns.com
+  default-nameserver:
+  - 223.5.5.5
+  - 119.29.29.29
+  nameserver:
+  - 223.5.5.5
+  - 119.29.29.29
+  proxy-server-nameserver:
+  - 223.5.5.5
+  - 119.29.29.29
+proxies:
+- name: 🇯🇵【亚洲】日本01丨Vless
+  type: vless
+  server: 52.195.164.215
+  port: 443
+  uuid: d0acc58e-0af6-4345-8e13-90ceb8e37351
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  skip-cert-verify: true
+  client-fingerprint: ios
+  servername: www.bing.com
+- name: 🇸🇬 【亚洲】新加坡01丨Vless
+  type: vless
+  server: 13.215.173.116
+  port: 443
+  uuid: d0acc58e-0af6-4345-8e13-90ceb8e37351
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  skip-cert-verify: true
+  client-fingerprint: chrome
+  servername: www.shopify.com
+- name: 🇸🇬 【亚洲】新加坡02丨Vless
+  type: vless
+  server: 3.0.78.117
+  port: 443
+  uuid: d0acc58e-0af6-4345-8e13-90ceb8e37351
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  skip-cert-verify: true
+  client-fingerprint: ios
+  servername: www.shopify.com
+- name: 🇯🇵【亚洲】日本02丨直连
+  type: trojan
+  server: 54.95.128.78
+  port: 443
+  password: d0acc58e-0af6-4345-8e13-90ceb8e37351
+  udp: true
+  sni: www.bing.com
+  skip-cert-verify: true
+- name: 🇰🇷【亚洲】韩国01三网优化 2x
+  type: trojan
+  server: 43.203.148.54
+  port: 443
+  password: d0acc58e-0af6-4345-8e13-90ceb8e37351
+  udp: true
+  sni: m.sinsangmarket.kr
+  skip-cert-verify: true
+- name: 🇭🇰【亚洲】香港01丨直连
+  server: 42.200.172.20
+  port: 20000
+  ports: 20000-50000
+  mport: 20000-50000
+  udp: true
+  skip-cert-verify: true
+  sni: www.78778m.cn
+  type: hysteria2
+  password: d0acc58e-0af6-4345-8e13-90ceb8e37351
+- name: 🇭🇰【亚洲】香港02丨直连
+  server: 42.200.173.171
+  port: 443
+  udp: true
+  skip-cert-verify: true
+  sni: www.78778m.cn
+  type: hysteria2
+  password: d0acc58e-0af6-4345-8e13-90ceb8e37351
+- name: 🇭🇰【亚洲】香港03丨直连
+  server: 42.200.172.132
+  port: 443
+  udp: true
+  skip-cert-verify: true
+  sni: www.78778m.cn
+  type: hysteria2
+  password: d0acc58e-0af6-4345-8e13-90ceb8e37351
+- name: 🇸🇬【亚洲】新加坡01丨直连
+  server: 172.104.62.16
+  port: 20000
+  ports: 20000-50000
+  mport: 20000-50000
+  udp: true
+  skip-cert-verify: true
+  sni: www.bing.com
+  type: hysteria2
+  password: d0acc58e-0af6-4345-8e13-90ceb8e37351
+- name: 🇸🇬【亚洲】新加坡02丨直连
+  server: 139.162.61.204
+  port: 20000
+  ports: 20000-50000
+  mport: 20000-50000
+  udp: true
+  skip-cert-verify: true
+  sni: www.bing.com
+  type: hysteria2
+  password: d0acc58e-0af6-4345-8e13-90ceb8e37351
+- name: 🇺🇸【北美洲】美国01原生丨直连【2x】
+  server: 172.235.44.172
+  port: 20000
+  ports: 20000-50000
+  mport: 20000-50000
+  udp: true
+  skip-cert-verify: true
+  sni: bing.com
+  type: hysteria2
+  password: d0acc58e-0af6-4345-8e13-90ceb8e37351
+- name: 🇺🇸【北美洲】美国02原生丨直连【2x】
+  server: 172.235.44.173
+  port: 20000
+  ports: 20000-50000
+  mport: 20000-50000
+  udp: true
+  skip-cert-verify: true
+  sni: www.bing.com
+  type: hysteria2
+  password: d0acc58e-0af6-4345-8e13-90ceb8e37351
+- name: 🇭🇰【亚洲】香港01丨V6【1x】
+  type: trojan
+  server: ptxlv601.131497.xyz
+  port: 54357
+  password: d0acc58e-0af6-4345-8e13-90ceb8e37351
+  udp: true
+  sni: www.lamer.com.hk
+  skip-cert-verify: true
+- name: 🇭🇰【亚洲】香港02丨V6【1x】
+  type: trojan
+  server: ptxlv602.131497.xyz
+  port: 54357
+  password: d0acc58e-0af6-4345-8e13-90ceb8e37351
+  udp: true
+  sni: www.lamer.com.hk
+  skip-cert-verify: true
+- name: 🇸🇬【亚洲】新加坡01丨V6【1x】
+  type: trojan
+  server: ptxlv601.131497.xyz
+  port: 54258
+  password: d0acc58e-0af6-4345-8e13-90ceb8e37351
+  udp: true
+  sni: www.bing.com
+  skip-cert-verify: true
+- name: 🇸🇬【亚洲】新加坡02丨V6【1x】
+  type: trojan
+  server: ptxlv602.131497.xyz
+  port: 54258
+  password: d0acc58e-0af6-4345-8e13-90ceb8e37351
+  udp: true
+  sni: www.bing.com
+  skip-cert-verify: true
+- name: 🇯🇵【亚洲】日本01丨V6【1x】
+  type: trojan
+  server: ptxlv601.131497.xyz
+  port: 54261
+  password: d0acc58e-0af6-4345-8e13-90ceb8e37351
+  udp: true
+  sni: www.bing.com
+  skip-cert-verify: true
+- name: 🇯🇵【亚洲】日本02丨V6【1x】
+  type: trojan
+  server: ptxlv602.131497.xyz
+  port: 54261
+  password: d0acc58e-0af6-4345-8e13-90ceb8e37351
+  udp: true
+  sni: www.bing.com
+  skip-cert-verify: true
+- name: 🇺🇸【北美洲】美国01丨V6【1x】
+  type: trojan
+  server: ptxlv601.131497.xyz
+  port: 54273
+  password: d0acc58e-0af6-4345-8e13-90ceb8e37351
+  udp: true
+  sni: www.bing.com
+  skip-cert-verify: true
+- name: 🇺🇸【北美洲】美国02丨V6【1x】
+  type: trojan
+  server: ptxlv602.131497.xyz
+  port: 54273
+  password: d0acc58e-0af6-4345-8e13-90ceb8e37351
+  udp: true
+  sni: www.bing.com
+  skip-cert-verify: true
+proxy-groups:
+- name: 宝可梦
+  type: select
+  proxies:
+  - 🇭🇰【亚洲】香港01丨直连
+  - 🇭🇰【亚洲】香港02丨直连
+  - 🇭🇰【亚洲】香港03丨直连
+  - 🇸🇬【亚洲】新加坡01丨直连
+  - 🇸🇬【亚洲】新加坡02丨直连
+  - 🇸🇬 【亚洲】新加坡01丨Vless
+  - 🇸🇬 【亚洲】新加坡02丨Vless
+  - 🇯🇵【亚洲】日本01丨Vless
+  - 🇯🇵【亚洲】日本02丨直连
+  - 🇰🇷【亚洲】韩国01三网优化 2x
+  - 🇺🇸【北美洲】美国01原生丨直连【2x】
+  - 🇺🇸【北美洲】美国02原生丨直连【2x】
+  - 🇭🇰【亚洲】香港01丨V6【1x】
+  - 🇭🇰【亚洲】香港02丨V6【1x】
+  - 🇸🇬【亚洲】新加坡01丨V6【1x】
+  - 🇸🇬【亚洲】新加坡02丨V6【1x】
+  - 🇯🇵【亚洲】日本01丨V6【1x】
+  - 🇯🇵【亚洲】日本02丨V6【1x】
+  - 🇺🇸【北美洲】美国01丨V6【1x】
+  - 🇺🇸【北美洲】美国02丨V6【1x】
+- name: 🤖 AI 服务
+  type: select
+  proxies:
+  - 宝可梦
+  - 🇭🇰【亚洲】香港01丨直连
+  - 🇭🇰【亚洲】香港02丨直连
+  - 🇭🇰【亚洲】香港03丨直连
+  - 🇸🇬【亚洲】新加坡01丨直连
+  - 🇸🇬【亚洲】新加坡02丨直连
+  - 🇸🇬 【亚洲】新加坡01丨Vless
+  - 🇸🇬 【亚洲】新加坡02丨Vless
+  - 🇯🇵【亚洲】日本01丨Vless
+  - 🇯🇵【亚洲】日本02丨直连
+  - 🇰🇷【亚洲】韩国01三网优化 2x
+  - 🇺🇸【北美洲】美国01原生丨直连【2x】
+  - 🇺🇸【北美洲】美国02原生丨直连【2x】
+  - 🇭🇰【亚洲】香港01丨V6【1x】
+  - 🇭🇰【亚洲】香港02丨V6【1x】
+  - 🇸🇬【亚洲】新加坡01丨V6【1x】
+  - 🇸🇬【亚洲】新加坡02丨V6【1x】
+  - 🇯🇵【亚洲】日本01丨V6【1x】
+  - 🇯🇵【亚洲】日本02丨V6【1x】
+  - 🇺🇸【北美洲】美国01丨V6【1x】
+  - 🇺🇸【北美洲】美国02丨V6【1x】
+- name: 📺 流媒体
+  type: select
+  proxies:
+  - 宝可梦
+  - DIRECT
+  - 🇭🇰【亚洲】香港01丨直连
+  - 🇭🇰【亚洲】香港02丨直连
+  - 🇭🇰【亚洲】香港03丨直连
+  - 🇸🇬【亚洲】新加坡01丨直连
+  - 🇸🇬【亚洲】新加坡02丨直连
+  - 🇸🇬 【亚洲】新加坡01丨Vless
+  - 🇸🇬 【亚洲】新加坡02丨Vless
+  - 🇯🇵【亚洲】日本01丨Vless
+  - 🇯🇵【亚洲】日本02丨直连
+  - 🇰🇷【亚洲】韩国01三网优化 2x
+  - 🇺🇸【北美洲】美国01原生丨直连【2x】
+  - 🇺🇸【北美洲】美国02原生丨直连【2x】
+  - 🇭🇰【亚洲】香港01丨V6【1x】
+  - 🇭🇰【亚洲】香港02丨V6【1x】
+  - 🇸🇬【亚洲】新加坡01丨V6【1x】
+  - 🇸🇬【亚洲】新加坡02丨V6【1x】
+  - 🇯🇵【亚洲】日本01丨V6【1x】
+  - 🇯🇵【亚洲】日本02丨V6【1x】
+  - 🇺🇸【北美洲】美国01丨V6【1x】
+  - 🇺🇸【北美洲】美国02丨V6【1x】
+- name: 📲 Telegram
+  type: select
+  proxies:
+  - 宝可梦
+  - 🇭🇰【亚洲】香港01丨直连
+  - 🇭🇰【亚洲】香港02丨直连
+  - 🇭🇰【亚洲】香港03丨直连
+  - 🇸🇬【亚洲】新加坡01丨直连
+  - 🇸🇬【亚洲】新加坡02丨直连
+  - 🇸🇬 【亚洲】新加坡01丨Vless
+  - 🇸🇬 【亚洲】新加坡02丨Vless
+  - 🇯🇵【亚洲】日本01丨Vless
+  - 🇯🇵【亚洲】日本02丨直连
+  - 🇰🇷【亚洲】韩国01三网优化 2x
+  - 🇺🇸【北美洲】美国01原生丨直连【2x】
+  - 🇺🇸【北美洲】美国02原生丨直连【2x】
+  - 🇭🇰【亚洲】香港01丨V6【1x】
+  - 🇭🇰【亚洲】香港02丨V6【1x】
+  - 🇸🇬【亚洲】新加坡01丨V6【1x】
+  - 🇸🇬【亚洲】新加坡02丨V6【1x】
+  - 🇯🇵【亚洲】日本01丨V6【1x】
+  - 🇯🇵【亚洲】日本02丨V6【1x】
+  - 🇺🇸【北美洲】美国01丨V6【1x】
+  - 🇺🇸【北美洲】美国02丨V6【1x】
+- name: 📱 社交媒体
+  type: select
+  proxies:
+  - 宝可梦
+  - DIRECT
+  - 🇭🇰【亚洲】香港01丨直连
+  - 🇭🇰【亚洲】香港02丨直连
+  - 🇭🇰【亚洲】香港03丨直连
+  - 🇸🇬【亚洲】新加坡01丨直连
+  - 🇸🇬【亚洲】新加坡02丨直连
+  - 🇸🇬 【亚洲】新加坡01丨Vless
+  - 🇸🇬 【亚洲】新加坡02丨Vless
+  - 🇯🇵【亚洲】日本01丨Vless
+  - 🇯🇵【亚洲】日本02丨直连
+  - 🇰🇷【亚洲】韩国01三网优化 2x
+  - 🇺🇸【北美洲】美国01原生丨直连【2x】
+  - 🇺🇸【北美洲】美国02原生丨直连【2x】
+  - 🇭🇰【亚洲】香港01丨V6【1x】
+  - 🇭🇰【亚洲】香港02丨V6【1x】
+  - 🇸🇬【亚洲】新加坡01丨V6【1x】
+  - 🇸🇬【亚洲】新加坡02丨V6【1x】
+  - 🇯🇵【亚洲】日本01丨V6【1x】
+  - 🇯🇵【亚洲】日本02丨V6【1x】
+  - 🇺🇸【北美洲】美国01丨V6【1x】
+  - 🇺🇸【北美洲】美国02丨V6【1x】
+- name: 🌐 Google 服务
+  type: select
+  proxies:
+  - 宝可梦
+  - 🇭🇰【亚洲】香港01丨直连
+  - 🇭🇰【亚洲】香港02丨直连
+  - 🇭🇰【亚洲】香港03丨直连
+  - 🇸🇬【亚洲】新加坡01丨直连
+  - 🇸🇬【亚洲】新加坡02丨直连
+  - 🇸🇬 【亚洲】新加坡01丨Vless
+  - 🇸🇬 【亚洲】新加坡02丨Vless
+  - 🇯🇵【亚洲】日本01丨Vless
+  - 🇯🇵【亚洲】日本02丨直连
+  - 🇰🇷【亚洲】韩国01三网优化 2x
+  - 🇺🇸【北美洲】美国01原生丨直连【2x】
+  - 🇺🇸【北美洲】美国02原生丨直连【2x】
+  - 🇭🇰【亚洲】香港01丨V6【1x】
+  - 🇭🇰【亚洲】香港02丨V6【1x】
+  - 🇸🇬【亚洲】新加坡01丨V6【1x】
+  - 🇸🇬【亚洲】新加坡02丨V6【1x】
+  - 🇯🇵【亚洲】日本01丨V6【1x】
+  - 🇯🇵【亚洲】日本02丨V6【1x】
+  - 🇺🇸【北美洲】美国01丨V6【1x】
+  - 🇺🇸【北美洲】美国02丨V6【1x】
+- name: 🎮 游戏平台
+  type: select
+  proxies:
+  - 宝可梦
+  - DIRECT
+  - 🇭🇰【亚洲】香港01丨直连
+  - 🇭🇰【亚洲】香港02丨直连
+  - 🇭🇰【亚洲】香港03丨直连
+  - 🇸🇬【亚洲】新加坡01丨直连
+  - 🇸🇬【亚洲】新加坡02丨直连
+  - 🇸🇬 【亚洲】新加坡01丨Vless
+  - 🇸🇬 【亚洲】新加坡02丨Vless
+  - 🇯🇵【亚洲】日本01丨Vless
+  - 🇯🇵【亚洲】日本02丨直连
+  - 🇰🇷【亚洲】韩国01三网优化 2x
+  - 🇺🇸【北美洲】美国01原生丨直连【2x】
+  - 🇺🇸【北美洲】美国02原生丨直连【2x】
+  - 🇭🇰【亚洲】香港01丨V6【1x】
+  - 🇭🇰【亚洲】香港02丨V6【1x】
+  - 🇸🇬【亚洲】新加坡01丨V6【1x】
+  - 🇸🇬【亚洲】新加坡02丨V6【1x】
+  - 🇯🇵【亚洲】日本01丨V6【1x】
+  - 🇯🇵【亚洲】日本02丨V6【1x】
+  - 🇺🇸【北美洲】美国01丨V6【1x】
+  - 🇺🇸【北美洲】美国02丨V6【1x】
+- name: 🍎 Apple 服务
+  type: select
+  proxies:
+  - 宝可梦
+  - DIRECT
+  - 🇭🇰【亚洲】香港01丨直连
+  - 🇭🇰【亚洲】香港02丨直连
+  - 🇭🇰【亚洲】香港03丨直连
+  - 🇸🇬【亚洲】新加坡01丨直连
+  - 🇸🇬【亚洲】新加坡02丨直连
+  - 🇸🇬 【亚洲】新加坡01丨Vless
+  - 🇸🇬 【亚洲】新加坡02丨Vless
+  - 🇯🇵【亚洲】日本01丨Vless
+  - 🇯🇵【亚洲】日本02丨直连
+  - 🇰🇷【亚洲】韩国01三网优化 2x
+  - 🇺🇸【北美洲】美国01原生丨直连【2x】
+  - 🇺🇸【北美洲】美国02原生丨直连【2x】
+  - 🇭🇰【亚洲】香港01丨V6【1x】
+  - 🇭🇰【亚洲】香港02丨V6【1x】
+  - 🇸🇬【亚洲】新加坡01丨V6【1x】
+  - 🇸🇬【亚洲】新加坡02丨V6【1x】
+  - 🇯🇵【亚洲】日本01丨V6【1x】
+  - 🇯🇵【亚洲】日本02丨V6【1x】
+  - 🇺🇸【北美洲】美国01丨V6【1x】
+  - 🇺🇸【北美洲】美国02丨V6【1x】
+- name: 🪟 Microsoft 服务
+  type: select
+  proxies:
+  - 宝可梦
+  - DIRECT
+  - 🇭🇰【亚洲】香港01丨直连
+  - 🇭🇰【亚洲】香港02丨直连
+  - 🇭🇰【亚洲】香港03丨直连
+  - 🇸🇬【亚洲】新加坡01丨直连
+  - 🇸🇬【亚洲】新加坡02丨直连
+  - 🇸🇬 【亚洲】新加坡01丨Vless
+  - 🇸🇬 【亚洲】新加坡02丨Vless
+  - 🇯🇵【亚洲】日本01丨Vless
+  - 🇯🇵【亚洲】日本02丨直连
+  - 🇰🇷【亚洲】韩国01三网优化 2x
+  - 🇺🇸【北美洲】美国01原生丨直连【2x】
+  - 🇺🇸【北美洲】美国02原生丨直连【2x】
+  - 🇭🇰【亚洲】香港01丨V6【1x】
+  - 🇭🇰【亚洲】香港02丨V6【1x】
+  - 🇸🇬【亚洲】新加坡01丨V6【1x】
+  - 🇸🇬【亚洲】新加坡02丨V6【1x】
+  - 🇯🇵【亚洲】日本01丨V6【1x】
+  - 🇯🇵【亚洲】日本02丨V6【1x】
+  - 🇺🇸【北美洲】美国01丨V6【1x】
+  - 🇺🇸【北美洲】美国02丨V6【1x】
+- name: 🛑 广告拦截
+  type: select
+  proxies:
+  - REJECT
+  - DIRECT
+  - 🇭🇰【亚洲】香港01丨直连
+  - 🇭🇰【亚洲】香港02丨直连
+  - 🇭🇰【亚洲】香港03丨直连
+  - 🇸🇬【亚洲】新加坡01丨直连
+  - 🇸🇬【亚洲】新加坡02丨直连
+  - 🇸🇬 【亚洲】新加坡01丨Vless
+  - 🇸🇬 【亚洲】新加坡02丨Vless
+  - 🇯🇵【亚洲】日本01丨Vless
+  - 🇯🇵【亚洲】日本02丨直连
+  - 🇰🇷【亚洲】韩国01三网优化 2x
+  - 🇺🇸【北美洲】美国01原生丨直连【2x】
+  - 🇺🇸【北美洲】美国02原生丨直连【2x】
+  - 🇭🇰【亚洲】香港01丨V6【1x】
+  - 🇭🇰【亚洲】香港02丨V6【1x】
+  - 🇸🇬【亚洲】新加坡01丨V6【1x】
+  - 🇸🇬【亚洲】新加坡02丨V6【1x】
+  - 🇯🇵【亚洲】日本01丨V6【1x】
+  - 🇯🇵【亚洲】日本02丨V6【1x】
+  - 🇺🇸【北美洲】美国01丨V6【1x】
+  - 🇺🇸【北美洲】美国02丨V6【1x】
