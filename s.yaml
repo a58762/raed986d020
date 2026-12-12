@@ -83,7 +83,7 @@ proxies:
   udp: true
 - name: 香港01-IPLC2-EIP
   type: vmess
-  server: c903x3n2.j0d.qwer123.net
+  server: wnq79jh8.j0d.qwer123.net
   port: 53011
   uuid: a9837990-20db-430b-906a-206758f52bb8
   alterId: 0
@@ -99,7 +99,7 @@ proxies:
   udp: true
 - name: 台湾01-IPLC2-EIP
   type: vmess
-  server: c903x3n2.j0d.qwer123.net
+  server: wnq79jh8.j0d.qwer123.net
   port: 53021
   uuid: a9837990-20db-430b-906a-206758f52bb8
   alterId: 0
@@ -115,7 +115,7 @@ proxies:
   udp: true
 - name: 新加坡01-IPLC2-EIP
   type: vmess
-  server: c903x3n2.j0d.qwer123.net
+  server: wnq79jh8.j0d.qwer123.net
   port: 53031
   uuid: a9837990-20db-430b-906a-206758f52bb8
   alterId: 0
@@ -131,7 +131,7 @@ proxies:
   udp: true
 - name: 日本01-IPLC2-EIP
   type: vmess
-  server: c903x3n2.j0d.qwer123.net
+  server: wnq79jh8.j0d.qwer123.net
   port: 53041
   uuid: a9837990-20db-430b-906a-206758f52bb8
   alterId: 0
@@ -155,7 +155,7 @@ proxies:
   udp: true
 - name: 美国01-IPLC2-EIP
   type: vmess
-  server: c903x3n2.j0d.qwer123.net
+  server: wnq79jh8.j0d.qwer123.net
   port: 53051
   uuid: a9837990-20db-430b-906a-206758f52bb8
   alterId: 0
@@ -163,7 +163,7 @@ proxies:
   udp: true
 - name: 美国02-IPLC2-EIP
   type: vmess
-  server: c903x3n2.j0d.qwer123.net
+  server: wnq79jh8.j0d.qwer123.net
   port: 53052
   uuid: a9837990-20db-430b-906a-206758f52bb8
   alterId: 0
